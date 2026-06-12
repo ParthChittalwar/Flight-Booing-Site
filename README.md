@@ -1,5 +1,6 @@
 # Mini Project 
 Flight Booking Site Project created as UI design mini project in day 3 React-JS learning journey , Checkout My Learning-React-JS github repository for more mini project codes
+Learning React JS - https://github.com/ParthChittalwar/Learning-React-JS
 
 # React + Vite
 
